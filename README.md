@@ -29,7 +29,6 @@ Construo sistemas agênticos com **LangGraph**, pipelines de **RAG** com embeddi
 | [**Trama**](https://github.com/lzAmaral/Trama-AI) | App nativo para macOS que orquestra agentes de código, projetos e terminais em um só lugar | Swift 6 · SwiftUI · Rust |
 | [**VetNoCampo**](https://vetnocampo.com.br/landing) | SaaS em produção com usuários reais: registro de visitas, cobrança e PDF para veterinários de campo | SaaS · Stripe · Google Calendar |
 | [**WebCars**](https://github.com/lzAmaral/FluxoMind_WebCars) | E-commerce de veículos com assistente de IA em RAG ancorada no catálogo real e lead scoring | Next.js · Node.js · pgvector · Gemini |
-| [**Mercado Tech Brasil**](https://github.com/lzAmaral/caged-etl-analytics) | ETL de 411 mil registros do Novo CAGED com dashboard de salários e contratações de TI | Java · Spring Batch · PostgreSQL |
 
 ## Tecnologias
 
